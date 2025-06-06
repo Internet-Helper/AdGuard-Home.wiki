@@ -1,1 +1,1 @@
-<p align="center">Нравится проект? Можете поддержать аренду сервера GeoHide DNS через [CloudTips](https://pay.cloudtips.ru/p/ddeac224) или [Юмани](https://yoomoney.ru/to/41001945296522), либо скинуть на чашечку кофе ☕</p>
+Нравится проект? Можете поддержать аренду сервера GeoHide DNS через [CloudTips](https://pay.cloudtips.ru/p/ddeac224) или [Юмани](https://yoomoney.ru/to/41001945296522), либо скинуть на чашечку кофе ☕
