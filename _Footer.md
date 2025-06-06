@@ -1,1 +1,1 @@
-![Logo](https://github.com/user-attachments/assets/bb3a5381-bf24-4bfc-91b3-0f1f77b0ac62)
+Нравится проект? Можете поддержать аренду сервера GeoHide DNS через [CloudTips](https://pay.cloudtips.ru/p/ddeac224) или [Юмани](https://yoomoney.ru/to/41001945296522), либо скинуть на чашечку кофе ☕
