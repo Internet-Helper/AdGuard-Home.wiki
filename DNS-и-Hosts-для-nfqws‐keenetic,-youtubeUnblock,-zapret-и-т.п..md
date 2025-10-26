@@ -17,7 +17,59 @@
 
 ## 1.1 На примере Keenetic/Netcraze 
 
-Зайдите в `Интернет-фильтры` → `Настройка DNS` → `Добавить сервер`
+Список нужных доменов для каждого сайта:
+
+Instagram:
+```
+cdninstagram.com
+```
+```
+instagram.com
+```
+```
+facebook.com
+```
+
+X (Twitter):
+```
+twimg.com
+```
+```
+twitter.com
+```
+```
+x.com
+```
+
+Facebook:
+```
+facebook.com
+```
+```
+facebook.net
+```
+```
+fbcdn.com
+```
+```
+fbcdn.net
+```
+
+Необязательно, но возможно потребуется:
+```
+akamaized.net
+ig.me
+fb.com
+fb.me
+fbsbx.com
+licdn.com
+tfbnw.net
+thefacebook.com
+tweetdeck.com
+t.co
+```
+
+Чтобы их использовать зайдите в `Интернет-фильтры` → `Настройка DNS` → `Добавить сервер`
 
 <img alt="1" src="https://github.com/user-attachments/assets/77fef63e-b5f1-4e80-a4bd-26772c2a8eac" />  
 
