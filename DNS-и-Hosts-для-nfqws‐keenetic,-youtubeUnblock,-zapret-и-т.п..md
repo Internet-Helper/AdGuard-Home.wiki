@@ -1,12 +1,12 @@
-**Очень важное пояснение!**  
+**ОЧЕНЬ ВАЖНОЕ ПОЯСНЕНИЕ!**  
   
-Для работы зарубежных соцсетей и некоторых других сайтов НЕОБХОДИМО получать незаблокированные IP адреса их серверов.  
-В ином случае, НИКОГДА не получится зайти при любой работающий стратегии для [nfqws-keenetic](https://github.com/Anonym-tsk/nfqws-keenetic), [youtubeUnblock](https://github.com/Waujito/youtubeUnblock), [zapret](https://github.com/bol-van/zapret) и других похожих решений.  
+Для работы определенных зарубежных соцсетей и некоторых других сайтов НЕОБХОДИМО получать незаблокированные IP адреса их серверов.  
+В ином случае НИКОГДА не получится зайти при любой работающий стратегии для [nfqws-keenetic](https://github.com/Anonym-tsk/nfqws-keenetic), [youtubeUnblock](https://github.com/Waujito/youtubeUnblock), [zapret](https://github.com/bol-van/zapret) и других похожих решений.  
 
 ***
 
 **Как это сделать?**  
-1. Использовать DNS сервера которые всегда отдают незаблокированные IP адреса;
+1. Использовать DNS сервера которые всегда отдают незаблокированные IP адреса (можно только к определенным доменам);
 2. Прописать в хост (hosts) на используемом устройстве (роутере, телефоне или компьютере) незаблокированные IP адреса к определенным доменам.
 
 Далее будут показаны примеры на скриншотах для лучшего понимания и по такому же принципу это можно делать на других системах или роутерах.
@@ -24,7 +24,7 @@
 Выберите по желанию `Тип сервера DNS`, например `DNS-over-HTTPS` или `DNS-over-TLS`.  
 Ещё можно `По умолчанию`, но ТОЛЬКО при условии, что ваш интернет-провайдер не изменяет принудительно DNS ответы (это называется DNS spoofing)
 
-<img alt="2" src="https://github.com/user-attachments/assets/2ffd00ce-72a0-493d-8499-64056b3bdf52" />  
+<img alt="image" src="https://github.com/user-attachments/assets/cc6b3a85-4a45-4f1c-8c3c-a640874ce84d" />  
 
 Введите DNS адрес на любой из предложенных (только тестирование поможет выявить какой из них выдает вам незаблокированные IP адреса):
 | DNS           | Адреса                                                                 |
@@ -37,6 +37,9 @@
 | **[Quad9](https://adguard-dns.io/kb/ru/general/dns-providers/#quad9-dns)**          | `https://dns.quad9.net/dns-query tls://dns.quad9.net 9.9.9.9 149.112.112.112`                           |
 | **[Comodo Secure DNS](https://adguard-dns.io/kb/ru/general/dns-providers/#comodo-secure-dns)** | `8.26.56.26 8.20.247.20`                                                       |
 
+Если не подошло или нравится ничего из предложенного, можете посмотреть ещё [тут.](https://adguard-dns.io/kb/ru/general/dns-providers)  
+После выбора DNS сервера добавьте так же домен и нажмите `Сохранить`:
+
 <img alt="3" src="https://github.com/user-attachments/assets/a533e857-86ee-4ab3-bcc2-3065f3573c82" />  
 
 В итоге должно выглядеть аналогичным образом:
@@ -44,6 +47,6 @@
 <img alt="4" src="https://github.com/user-attachments/assets/52ce9f70-85a5-463c-bc18-6f2a948598c5" />  
 
 **ОЧЕНЬ ВАЖНО!**  
-Если проверяете через компьютер, то нужно дополнительно [скидывать DNS кэш](https://www.google.com/search?q=%D1%81%D0%BA%D0%B8%D0%BD%D1%83%D1%82%D1%8C+dns+%D0%BA%D1%8D%D1%88&oq=%D1%81%D0%BA%D0%B8%D0%BD%D1%83%D1%82%D1%8C+dns+&gs_lcrp=EgZjaHJvbWUqCAgBEAAYFhgeMgYIABBFGDkyCAgBEAAYFhgeMggIAhAAGBYYHjIICAMQABgWGB4yCggEEAAYgAQYogQyBwgFEAAY7wUyCggGEAAYgAQYogTSAQgzNjQ4ajBqMagCALACAA&sourceid=chrome&ie=UTF-8) после закрытия браузера. Для телефонов обычно достаточно закрыть браузер или приложение и открыть заново.
+Если проверяете работоспособность через компьютер, то нужно дополнительно [скидывать DNS кэш](https://www.google.com/search?q=%D1%81%D0%BA%D0%B8%D0%BD%D1%83%D1%82%D1%8C+dns+%D0%BA%D1%8D%D1%88&oq=%D1%81%D0%BA%D0%B8%D0%BD%D1%83%D1%82%D1%8C+dns+&gs_lcrp=EgZjaHJvbWUqCAgBEAAYFhgeMgYIABBFGDkyCAgBEAAYFhgeMggIAhAAGBYYHjIICAMQABgWGB4yCggEEAAYgAQYogQyBwgFEAAY7wUyCggGEAAYgAQYogTSAQgzNjQ4ajBqMagCALACAA&sourceid=chrome&ie=UTF-8) после закрытия браузера. Для телефонов обычно достаточно закрыть браузер или приложение и открыть заново.
 
 ## 1.2 На примере OpenWRT
