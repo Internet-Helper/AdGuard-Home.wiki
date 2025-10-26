@@ -1,4 +1,4 @@
-**ОЧЕНЬ ВАЖНОЕ ПОЯСНЕНИЕ!**  
+# **Очень важное пояснение!**  
   
 Для работы определенных зарубежных соцсетей и некоторых других сайтов НЕОБХОДИМО получать незаблокированные IP адреса их серверов.  
 В ином случае НИКОГДА не получится зайти при любой работающий стратегии для [nfqws-keenetic](https://github.com/Anonym-tsk/nfqws-keenetic), [youtubeUnblock](https://github.com/Waujito/youtubeUnblock), [zapret](https://github.com/bol-van/zapret) и других похожих решений.  
