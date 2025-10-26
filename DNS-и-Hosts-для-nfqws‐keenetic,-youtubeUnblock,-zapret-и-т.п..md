@@ -22,11 +22,11 @@
 <img alt="1" src="https://github.com/user-attachments/assets/77fef63e-b5f1-4e80-a4bd-26772c2a8eac" />  
 
 Выберите по желанию `Тип сервера DNS`, например `DNS-over-HTTPS` или `DNS-over-TLS`.  
-Ещё можно `По умолчанию`, но ТОЛЬКО при условии, что ваш интернет-провайдер не изменяет принудительно DNS ответы (это называется DNS spoofing)
+Ещё можно `По умолчанию`, но ТОЛЬКО при условии, что ваш интернет-провайдер не изменяет принудительно DNS ответы (это называется DNS spoofing):
 
 <img alt="image" src="https://github.com/user-attachments/assets/cc6b3a85-4a45-4f1c-8c3c-a640874ce84d" />  
 
-Введите DNS адрес на любой из предложенных (только тестирование поможет выявить какой из них выдает вам незаблокированные IP адреса):
+Как правило, эти DNS сервера отдают незаблокированные IP адреса, но только тестирование поможет выявить какой из них точно Вам подходит:
 | DNS           | Адреса                                                                 |
 |--------------------|--------------------------------------------------------------------------------------|
 | **[OpenNameserver.org](https://opennameserver.org)** | `https://ns1.opennameserver.org/dns-query 217.160.70.42 https://ns2.opennameserver.org/dns-query 213.202.211.221 https://ns3.opennameserver.org/dns-query 81.169.136.222` |
@@ -37,8 +37,8 @@
 | **[Quad9](https://adguard-dns.io/kb/ru/general/dns-providers/#quad9-dns)**          | `https://dns.quad9.net/dns-query tls://dns.quad9.net 9.9.9.9 149.112.112.112`                           |
 | **[Comodo Secure DNS](https://adguard-dns.io/kb/ru/general/dns-providers/#comodo-secure-dns)** | `8.26.56.26 8.20.247.20`                                                       |
 
-Если не подошло или нравится ничего из предложенного, можете посмотреть ещё [тут.](https://adguard-dns.io/kb/ru/general/dns-providers)  
-После выбора DNS сервера добавьте так же домен и нажмите `Сохранить`:
+Если ничего не подошло или не нравится из предложенного, можете попробовать другие DNS сервера [тут.](https://adguard-dns.io/kb/ru/general/dns-providers)  
+После выбора DNS сервера добавьте к нему так же домен и нажмите `Сохранить`:
 
 <img alt="3" src="https://github.com/user-attachments/assets/a533e857-86ee-4ab3-bcc2-3065f3573c82" />  
 
