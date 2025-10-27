@@ -1,6 +1,6 @@
 # **Очень важное пояснение!**  
   
-Для работы определенных зарубежных соцсетей и некоторых других сайтов НЕОБХОДИМО получать незаблокированные IP адреса их серверов.  
+Для работы определенных зарубежных соцсетей и некоторых других сайтов НЕОБХОДИМО получать НЕзаблокированные IP адреса их серверов.  
 В ином случае НИКОГДА не получится зайти при любой работающий стратегии для [nfqws-keenetic](https://github.com/Anonym-tsk/nfqws-keenetic), [youtubeUnblock](https://github.com/Waujito/youtubeUnblock), [zapret](https://github.com/bol-van/zapret) и других похожих решений.  
 
 ***
@@ -9,65 +9,13 @@
 1. Использовать DNS сервера которые всегда отдают незаблокированные IP адреса (можно только к определенным доменам);
 2. Прописать в хост (hosts) на используемом устройстве (роутере, телефоне или компьютере) незаблокированные IP адреса к определенным доменам.
 
-Далее будут показаны примеры на скриншотах для лучшего понимания и по такому же принципу это можно делать на других системах или роутерах.
+Далее будут показаны примеры на скриншотах для лучшего понимания. По схожему принципу можно это делать и в других роутерах или системах.
 
 ***
 
 # 1. Использование DNS
 
 ## 1.1 На примере Keenetic/Netcraze 
-
-Список нужных доменов для каждого сайта:
-
-Instagram:
-```
-cdninstagram.com
-```
-```
-instagram.com
-```
-```
-facebook.com
-```
-
-X (Twitter):
-```
-twimg.com
-```
-```
-twitter.com
-```
-```
-x.com
-```
-
-Facebook:
-```
-facebook.com
-```
-```
-facebook.net
-```
-```
-fbcdn.com
-```
-```
-fbcdn.net
-```
-
-Необязательно, но возможно потребуется:
-```
-akamaized.net
-ig.me
-fb.com
-fb.me
-fbsbx.com
-licdn.com
-tfbnw.net
-thefacebook.com
-tweetdeck.com
-t.co
-```
 
 Чтобы их использовать зайдите в `Интернет-фильтры` → `Настройка DNS` → `Добавить сервер`
 
@@ -90,15 +38,54 @@ t.co
 | **[Comodo Secure DNS](https://adguard-dns.io/kb/ru/general/dns-providers/#comodo-secure-dns)** | `8.26.56.26 8.20.247.20`                                                       |
 
 Если ничего не подошло или не нравится из предложенного, можете попробовать другие DNS сервера [тут.](https://adguard-dns.io/kb/ru/general/dns-providers)  
-После выбора DNS сервера добавьте к нему так же домен и нажмите `Сохранить`:
+После выбора DNS сервера пропишите к нему так же все домены для выбранной вами соцсети из списка ниже и нажмите `Сохранить`:
 
 <img alt="3" src="https://github.com/user-attachments/assets/a533e857-86ee-4ab3-bcc2-3065f3573c82" />  
 
-В итоге должно выглядеть аналогичным образом:
+Причём на одно добавление только один домен! Это значит что Вам нужно сделать, как минимум, три добавления.
+
+Instagram (запрещённая в РФ соцсеть компании Meta):
+```
+cdninstagram.com
+```
+```
+instagram.com
+```
+```
+facebook.com
+```
+
+Facebook (запрещённая в РФ соцсеть компании Meta):
+```
+facebook.com
+```
+```
+facebook.net
+```
+```
+fbcdn.com
+```
+```
+fbcdn.net
+```
+
+X (Twitter):
+```
+twimg.com
+```
+```
+twitter.com
+```
+```
+x.com
+```
+
+Одно добавление должно выглядеть похожим образом:
 
 <img alt="4" src="https://github.com/user-attachments/assets/52ce9f70-85a5-463c-bc18-6f2a948598c5" />  
 
 **ОЧЕНЬ ВАЖНО!**  
-Если проверяете работоспособность через компьютер, то нужно дополнительно [скидывать DNS кэш](https://www.google.com/search?q=%D1%81%D0%BA%D0%B8%D0%BD%D1%83%D1%82%D1%8C+dns+%D0%BA%D1%8D%D1%88&oq=%D1%81%D0%BA%D0%B8%D0%BD%D1%83%D1%82%D1%8C+dns+&gs_lcrp=EgZjaHJvbWUqCAgBEAAYFhgeMgYIABBFGDkyCAgBEAAYFhgeMggIAhAAGBYYHjIICAMQABgWGB4yCggEEAAYgAQYogQyBwgFEAAY7wUyCggGEAAYgAQYogTSAQgzNjQ4ajBqMagCALACAA&sourceid=chrome&ie=UTF-8) после закрытия браузера. Для телефонов обычно достаточно закрыть браузер или приложение и открыть заново.
+Keenetic/Netcraze ограничен записями 8 DoH и 8 DoT (в сумме 16 записей), включая указания отдельных доменов. Чтобы обойти это ограничение, можете поставить AdGuard Home по [этой инструкции.](https://github.com/Internet-Helper/AdGuard-Home/wiki/1.-%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%BD%D0%B0-Keenetic)  
+И если проверяете работоспособность через компьютер, то нужно дополнительно [скидывать DNS кэш](https://www.google.com/search?q=%D1%81%D0%BA%D0%B8%D0%BD%D1%83%D1%82%D1%8C+dns+%D0%BA%D1%8D%D1%88&oq=%D1%81%D0%BA%D0%B8%D0%BD%D1%83%D1%82%D1%8C+dns+&gs_lcrp=EgZjaHJvbWUqCAgBEAAYFhgeMgYIABBFGDkyCAgBEAAYFhgeMggIAhAAGBYYHjIICAMQABgWGB4yCggEEAAYgAQYogQyBwgFEAAY7wUyCggGEAAYgAQYogTSAQgzNjQ4ajBqMagCALACAA&sourceid=chrome&ie=UTF-8) после смены DNS сервера и закрытия браузера. Для телефонов обычно достаточно закрыть браузер или приложение и открыть заново.
 
 ## 1.2 На примере OpenWRT
