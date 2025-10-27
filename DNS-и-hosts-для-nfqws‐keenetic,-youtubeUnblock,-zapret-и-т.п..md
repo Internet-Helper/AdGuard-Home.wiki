@@ -89,3 +89,4 @@ Keenetic/Netcraze ограничен записями 8 DoH и 8 DoT (в сум�
 И если проверяете работоспособность через компьютер, то нужно дополнительно [скидывать DNS кэш](https://www.google.com/search?q=%D1%81%D0%BA%D0%B8%D0%BD%D1%83%D1%82%D1%8C+dns+%D0%BA%D1%8D%D1%88&oq=%D1%81%D0%BA%D0%B8%D0%BD%D1%83%D1%82%D1%8C+dns+&gs_lcrp=EgZjaHJvbWUqCAgBEAAYFhgeMgYIABBFGDkyCAgBEAAYFhgeMggIAhAAGBYYHjIICAMQABgWGB4yCggEEAAYgAQYogQyBwgFEAAY7wUyCggGEAAYgAQYogTSAQgzNjQ4ajBqMagCALACAA&sourceid=chrome&ie=UTF-8) после смены DNS сервера и закрытия браузера. Для телефонов обычно достаточно закрыть браузер или приложение и открыть заново.
 
 ## 1.2 На примере OpenWRT
+
